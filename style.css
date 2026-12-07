@@ -536,3 +536,118 @@ nav a:hover {
     }
 
 }
+
+/* =========================
+   SPEAKING PAGE
+   ========================= */
+
+.speaking {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 120px 30px;
+}
+
+.speaking > h1 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.speaking > .welcome {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.speaking > p:not(.welcome) {
+    max-width: 600px;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 80px;
+}
+
+
+/* INDIVIDUAL SPEAKING ENGAGEMENT */
+
+.speaking-item {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    padding-bottom: 50px;
+    margin-bottom: 50px;
+    border-bottom: 1px solid #ddd;
+}
+
+.speaking-item:last-child {
+    border-bottom: none;
+}
+
+
+/* SPEAKING IMAGE */
+
+.speaking-item img {
+    width: 40%;
+    height: auto;
+    display: block;
+}
+
+
+/* SPEAKING DESCRIPTION */
+
+.speaking-description {
+    flex: 1;
+    min-width: 0;
+}
+
+.speaking-description h2 {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.speaking-description p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.speaking-description .date {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+
+/* SPEAKING LINKS */
+
+.speaking-description a {
+    color: black;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.speaking-description a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   SPEAKING MOBILE
+   ========================= */
+
+@media (max-width: 700px) {
+
+    .speaking {
+        padding: 80px 25px;
+    }
+
+    .speaking-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .speaking-item img {
+        width: 100%;
+    }
+
+}
